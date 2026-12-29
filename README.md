@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SplitEasy – Shared Expenses Manager
  
 ## What is this project?
@@ -108,3 +109,7 @@ Each way of running the app keeps its own data, so groups you add with Live Serv
  
 To share groups between people, connect an online database in section 3 of `app.js`.
  
+=======
+# spliteasy
+Shared expenses manager with an interactive 3D balance chart. Split bills equally, by amount, percent or shares, and settle up in fewer payments. Built with HTML, CSS, JavaScript and three.js.
+>>>>>>> 9e1aed4218cf1325ccd08ffa35afb2a86fd66303
