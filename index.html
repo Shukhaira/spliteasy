@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SplitEasy – Shared Expenses Manager</title>
+<meta name="claude:search" content="A shared expenses manager for trips, flats and teams. A dashboard with a 3D balance chart: blue columns rise for people who are owed, red ones drop for people who owe, and arcs show the payments that settle everything. Add expenses, split them equally, by amount, percent or shares, and record payments. A bill splitter and group IOU tracker.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+<nav id="nav" aria-label="Groups">
+  <h1 class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="9.500" height="15" rx="2" fill="var(--act)"/><rect x="13.500" y="8" width="9.500" height="15" rx="2" fill="var(--owe)"/></svg>SplitEasy</h1>
+  <div id="groups"></div>
+  <button type="button" class="sec" data-act="new-group">New group</button>
+</nav>
+<main id="main"><div class="w">
+  <div id="top"></div>
+  <section id="stage" aria-label="Balances">
+    <canvas id="gl" aria-hidden="true"></canvas><div id="tags"></div>
+    <div class="sum"><p id="lead">Loading your groups</p><h2 id="head" aria-live="polite"></h2><p id="sub"></p></div>
+    <p id="flat" hidden>The 3D chart needs WebGL, which this browser has turned off. Everything else works as usual.</p>
+    <p id="hint"></p>
+  </section>
+  <dl id="kpi"></dl>
+
+  <div id="lower"><section id="list"></section><aside id="side"></aside></div>
+</div></main>
+</div>
+
+<div id="drawer" role="dialog" aria-label="Edit details"></div>
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
